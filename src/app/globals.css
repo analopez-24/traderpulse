@@ -1,0 +1,11 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Courier New', monospace; background: #f0f6ff; color: #0a1628; min-height: 100vh; }
+:root {
+  --green: #0077b6;
+  --red: #e63946;
+  --gold: #de9800;
+  --dark: #f0f6ff;
+  --card: #ffffff;
+  --border: #b8d4f0;
+  --muted: #5a7fa8;
+}
